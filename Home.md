@@ -1,4 +1,4 @@
-> [!NOTE]  
+> **Note:**  
 > As already stated in the [README](https://github.com/a-leithner/latex-vwa-template), this project
 > is directed toward Austrian students. Thus, all documentation is only available in German.
 
