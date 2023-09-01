@@ -1,0 +1,1 @@
+For this documentation: Copyright © 2023 Alexander Leithner. All rights reserved.
