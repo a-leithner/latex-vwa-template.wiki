@@ -2,7 +2,7 @@
 
 Im Ordner "kapitel" befinden sich bereits die Dateien "_abstract.tex" und "_vorwort.tex", die für die entsprechenden nicht-nummerierten Kapitel verwendet werden können. Diese sind bereits in der Hauptdatei "vwa.tex" korrekt eingebunden und übertitelt (Zeilen 109ff.).
 
-Haben Sie kein Vorwort, so können Sie die Zeilen 113&mdash;115 löschen oder durch Voranstellen eines Prozentzeichens auskommentieren.
+Haben Sie kein Vorwort, so können Sie die Zeilen 113&ndash;115 löschen oder durch Voranstellen eines Prozentzeichens auskommentieren.
 
 ## Neues Kapitel
 
