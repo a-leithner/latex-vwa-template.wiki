@@ -33,6 +33,8 @@ Wollen Sie also zum Beispiel mehrere Fußnotennummern hintereinander durch ein K
 ```
 Es wurde ein Komma nach `parskip=half` und `footnotes=multiple` in einer neuen Zeile eingefügt.
 
+Dieses Einfügen von Optionen ist das, was auf den anderen Seiten dieses Wikis als „Einfügen in die eckigen Klammern des Kommandos `\documentclass` in der `vwa.tex`“ bezeichnet wird.
+
 Die meisten Optionen stammen aus dem Paket [KOMA-Script](https://www.ctan.org/pkg/scrbook), die Dokumentenklasse selbst liefert aber noch ein paar eigene Optionen mit. Diese werden nachfolgend besprochen.
 
 ## Optionen der `vwa.cls`
