@@ -40,6 +40,8 @@ Das von dieser Vorlage (mittels `\maketitle`) erzeugte Deckblatt ist stets auf D
 Der folgende (unter LPPL-1.3 stehende, da Teil der `vwa.cls`) Code erzeugt in der `vwa.cls` das Deckblatt:
 ```latex
 % SPDX-License-Identifier: LPPL-1.3
+% Author: Alexander Leithner
+% https://github.com/a-leithner/latex-vwa-template
 \begingroup 
 	\begin{center}
 		\vspace*{\baselineskip}
@@ -61,6 +63,8 @@ Beachten Sie, dass die Kommandos `\@title`, `\@subtitle`, `\@author` und `\@date
 Auch die Selbstständigkeitserklärung ist nur auf Deutsch verfügbar. Sollten Sie eine englische Fassung benötigen (sprechen Sie zunächst mit Ihrer Betreuungsperson, ob überhaupt eine nötig ist), müssen Sie selbst dafür sorgen, dass an der richtigen Stelle eine entspr. Erklärung gesetzt wird. Als Anhaltspunkt ist dies der (unter LPPL-1.3 stehende) Code, der in der `vwa.cls` die Selbstständigkeitserklärung setzt:
 ```latex
 % SPDX-License-Identifier: LPPL-1.3
+% Author: Alexander Leithner
+% https://github.com/a-leithner/latex-vwa-template
 \newcommand*{\selbststaendigkeitserklaerung}{
 	\@ensuretownset
 	\thispagestyle{empty}
