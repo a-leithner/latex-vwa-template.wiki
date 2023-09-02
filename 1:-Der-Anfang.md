@@ -1,6 +1,8 @@
 Um diese Vorlage verwenden zu können, müssen Sie zunächst entweder das Projekt mittels Git klonen (wie das geht oder was das ist ist außerhalb des Rahmens dieser Dokumentation) oder alle Dateien gesammelt herunterladen. Dazu gibt es auf der [Hauptseite](https://github.com/a-leithner/latex-vwa-template) „Code“; in dem dortigen Popup finden Sie auch den Link „Download as ZIP“.
 
-Haben Sie die Dateien heruntergeladen und entpackt, können Sie fortfahren.
+Sind Sie hier auf GitHub registriert und angemeldet, können Sie alternativ auch ein eigenes Git-Repository für Ihre Arbeit erstellen, in dem Sie auf der Hauptseite des Repositorys den grünen „Use this template“-Knopf drücken.
+
+Haben Sie die Dateien heruntergeladen und entpackt bzw. Ihr eigenes Repository auf Ihren Computer geklont, können Sie fortfahren.
 
 ## LaTeX startklar machen
 
