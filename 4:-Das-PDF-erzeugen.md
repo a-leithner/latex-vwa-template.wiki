@@ -23,7 +23,7 @@ Unter Windows ist mitunter (wenn Sie einen entsprechenden Fehler erhalten) ein `
 
 Sie können diese Kommandos einfach über eine Eingabeaufforderung ausführen. Unter Windows erhalten Sie diese per `cmd.exe` (bzw. „Eingabeaufforderung“ im Startmenü), unter macOS über `Terminal.app` und unter Linux über „Konsole“, „Terminal“ oder „XTerm“.
 
-Für LaTeX-Editoren kann ich &mdash; da ich selbst keine verwende &mdash; keine Einstellungsauskunft geben; zumindest für TeXMaker könnte [diese Seite](https://texwelt.de/fragen/1909/wie-verwende-ich-biber-in-meinem-editor?Seite=1&focusedAnswerId=16701#16701) von Interesse sein (siehe auch das [Issue #1](https://github.com/a-leithner/latex-vwa-template/issues/1).
+Für LaTeX-Editoren kann ich &mdash; da ich selbst keine verwende &mdash; keine Einstellungsauskunft geben; zumindest für TeXMaker könnte [diese Seite](https://texwelt.de/fragen/1909/wie-verwende-ich-biber-in-meinem-editor?Seite=1&focusedAnswerId=16701#16701) von Interesse sein (siehe auch das [Issue #1](https://github.com/a-leithner/latex-vwa-template/issues/1)).
 
 ## Das PDF ansehen
 
