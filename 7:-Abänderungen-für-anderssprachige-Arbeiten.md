@@ -82,6 +82,6 @@ Auch die Selbstständigkeitserklärung ist nur auf Deutsch verfügbar. Sollten S
 	\end{tabular}
 }
 ```
-Beachten Sie, dass `\@ensuretownset` (außerhalb der `vwa.cls` de factor irrelevant) und `\@author` nur innerhalb der `vwa.cls` zur Verfügung stehen!
+Beachten Sie, dass `\@ensuretownset` (außerhalb der `vwa.cls` de facto irrelevant) und `\@author` nur innerhalb der `vwa.cls` zur Verfügung stehen!
 
 Wenn Sie eine eigene Selbstständigkeitserklärung setzen wollen, müssen Sie das Kommando `\selbststaendigkeitserklaerung` aus der `vwa.tex` entweder löschen oder auskommentieren.
