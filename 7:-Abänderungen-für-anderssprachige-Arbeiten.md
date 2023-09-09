@@ -37,9 +37,9 @@ in single `quotes'
 
 Das von dieser Vorlage (mittels `\maketitle`) erzeugte Deckblatt ist stets auf Deutsch abgefasst. Sie müssten, wenn Sie ein eigenes Deckblatt haben wollten, dieses Kommando in der `vwa.tex` entfernen und stattdessen ein eigenes Deckblatt basteln. Beachten Sie, dass Sie dadurch Vorzüge wie die automatisch gesetzte Gendererklärung (auch nur auf Deutsch verfügbar, da nur für Deutsch relevant) verlieren!
 
-Der folgende (unter LPPL-1.3 stehende, da Teil der `vwa.cls`) Code erzeugt in der `vwa.cls` das Deckblatt:
+Der folgende (unter LPPL-1.3c stehende, da Teil der `vwa.cls`) Code erzeugt in der `vwa.cls` das Deckblatt:
 ```latex
-% SPDX-License-Identifier: LPPL-1.3
+% SPDX-License-Identifier: LPPL-1.3c
 % Author: Alexander Leithner
 % https://github.com/a-leithner/latex-vwa-template
 \begingroup 
@@ -60,9 +60,9 @@ Beachten Sie, dass die Kommandos `\@title`, `\@subtitle`, `\@author` und `\@date
 
 ## Selbstständigkeitserklärung
 
-Auch die Selbstständigkeitserklärung ist nur auf Deutsch verfügbar. Sollten Sie eine englische Fassung benötigen (sprechen Sie zunächst mit Ihrer Betreuungsperson, ob überhaupt eine nötig ist), müssen Sie selbst dafür sorgen, dass an der richtigen Stelle eine entspr. Erklärung gesetzt wird. Als Anhaltspunkt ist dies der (unter LPPL-1.3 stehende) Code, der in der `vwa.cls` die Selbstständigkeitserklärung setzt:
+Auch die Selbstständigkeitserklärung ist nur auf Deutsch verfügbar. Sollten Sie eine englische Fassung benötigen (sprechen Sie zunächst mit Ihrer Betreuungsperson, ob überhaupt eine nötig ist), müssen Sie selbst dafür sorgen, dass an der richtigen Stelle eine entspr. Erklärung gesetzt wird. Als Anhaltspunkt ist dies der (unter LPPL-1.3c stehende) Code, der in der `vwa.cls` die Selbstständigkeitserklärung setzt:
 ```latex
-% SPDX-License-Identifier: LPPL-1.3
+% SPDX-License-Identifier: LPPL-1.3c
 % Author: Alexander Leithner
 % https://github.com/a-leithner/latex-vwa-template
 \newcommand*{\selbststaendigkeitserklaerung}{
