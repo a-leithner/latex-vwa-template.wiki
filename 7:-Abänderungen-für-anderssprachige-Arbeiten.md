@@ -2,7 +2,7 @@ Die Standardvorlage geht davon aus, dass Sie Ihre Arbeit auf Deutsch abfassen. I
 
 ## Silbentrennung
 
-Da Ihre Arbeit im Blocksatz gesetzt wird, ist Silbentrennung zwingend erforderlich. Dafür ist das Paket [`babel`](https://www.ctan.org/pkg/babel) zuständig, das mit folgendem Kommand (Z. 38) geladen wird:
+Da Ihre Arbeit im Blocksatz gesetzt wird, ist Silbentrennung zwingend erforderlich. Dafür ist das Paket [`babel`](https://www.ctan.org/pkg/babel) zuständig, das mit folgendem Kommando (Z. 38) geladen wird:
 ```latex
 \usepackage[naustrian]{babel}
 ```
@@ -10,13 +10,39 @@ Wie dort erklärt, ist die letzte angeführte Sprache die Standardsprache des Do
 
 Zwei Beispiele:
 ```latex
-\usepackage[naustrian,english]{babel}
+\usepackage[naustrian,english]{babel} % 1.
 % oder
-\usepackage[english,naustrian]{babel}
+\usepackage[english,naustrian]{babel} % 2.
 ```
 
   1. Hier wird die Arbeit auf Englisch abgefasst und stückweise kann nach Deutsch (neue österreichische Rechtschreibung) gewechselt werden.
   2. Hier wird die Arbeit auf Deutsch (neue österreichische Rechtschreibung) abgefasst und stückweise kann nach Englisch gewechselt werden.
+
+Sie können dann einzelne Passagen Ihrer Arbeit in der Zweitsprache abfassen, indem Sie mittels `\selectlanguage` die Sprache für die Silbentrennung ändern. Nehmen wir den Fall 2. von oben an, haben Sie hier ein Beispiel, wie Sie eine Passage auf Englisch setzen lassen:
+```latex
+Dieser Text ist auf Deutsch abgefasst und wird mit der
+Sprache ,,naustrian`` des ,,babel``--Paketes gesetzt
+und silbengetrennt.
+
+\selectlanguage{english}
+
+But this paragraph, on the other hand, is written in
+English and will by hyphenated using the ``english''
+language of the ``babel'' package.
+```
+
+Beachten Sie, dass Sie natürlich nach einer Passage in der Zweitsprache wieder in die Erstsprache (auf demselben Wege) zurückwechseln müssen. Insbesondere müssen Sie sicherstellen, dass die korrekte Sprache (also die Erstsprache) aktiv ist, wenn der Appendix mit Literaturverzeichnis usw. anfängt. D.h., am Ende Ihres letzten Kapitels sollten Sie sicherheitshalber noch einmal mittels `\selectlanguage` auf Ihre Erstsprache zurückwechseln! Ansonsten werden die verbleibenden, automatisch erstellten Kapitelüberschriften, falsch gesetzt!
+
+Haben Sie einzelne Satzteile, die Sie in einer anderen Sprache setzen möchten, können Sie das Kommando `\foreignlanguage` verwenden,
+das eine Sprache und den zu setzenden Satzteil übernimmt:
+```latex
+% In der Präambel:
+\usepackage[french,naustrian]{babel}
+
+% Nach \begin{document}:
+Der Name der französischen Sprache auf Französisch
+lautet \foreignlanguage{french}{français}.
+```
 
 Für weitere Informationen konsultieren Sie bitte die oben verlinkte Dokumentation des Babel-Paketes.
 
