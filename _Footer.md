@@ -1,1 +1,1 @@
-For this documentation: Copyright © 2023 Alexander Leithner. All rights reserved.
+For this documentation: Copyright © 2023, 2025 Alexander Leithner. All rights reserved.
