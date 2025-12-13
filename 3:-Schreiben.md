@@ -1,12 +1,12 @@
 ## Abstract und Vorwort
 
-Im Ordner "kapitel" befinden sich bereits die Dateien "_abstract.tex" und "_vorwort.tex", die für die entsprechenden nicht-nummerierten Kapitel verwendet werden können. Diese sind bereits in der Hauptdatei "vwa.tex" korrekt eingebunden und übertitelt (Zeilen 109ff.).
+Im Ordner "kapitel" befinden sich bereits die Dateien "_abstract.tex" und "_vorwort.tex", die für die entsprechenden nicht-nummerierten Kapitel verwendet werden können. Diese sind bereits in der Hauptdatei "vwa.tex" korrekt eingebunden und übertitelt (Zeilen 110ff.).
 
-Haben Sie kein Vorwort, so können Sie die Zeilen 113&ndash;115 löschen oder durch Voranstellen eines Prozentzeichens auskommentieren.
+Haben Sie kein Vorwort, so können Sie die Zeilen 114&ndash;116 löschen oder durch Voranstellen eines Prozentzeichens auskommentieren.
 
 ## Neues Kapitel
 
-Eigene Kapitel können in separaten, der Übersichtlichkeit zuliebe nummerierten, Dateien abgefasst und in die Hauptdatei eingebunden werden. Das sollte nach dem Kommando `\mainmatter`, also nach Zeile 121, passieren.
+Eigene Kapitel können in separaten, der Übersichtlichkeit zuliebe nummerierten, Dateien abgefasst und in die Hauptdatei eingebunden werden. Das sollte nach dem Kommando `\mainmatter`, also nach Zeile 122, passieren.
 
 Wie in der Hauptdatei gezeigt, können Sie eine Datei mit Hilfe ihres relativen Pfades (d.h. von "vwa.tex" aus sind Ordner und Dateinamen anzugeben, es muss nicht der ganze Pfad von `/` bzw. `C:\` weg angegeben werden) einbinden.
 
@@ -21,15 +21,15 @@ Ein neues Kapitel sollte immer mit dem Kommando `\chapter{Titel}` beginnen. Die 
 
 ## Appendizes
 
-Haben Sie Kapitel, die Sie gerne in den Anhang schieben möchten (Glossare, Transskripte, Versuchsprotokolle und dergleichen), können Sie noch nach dem Kommando `\appendix` (Z. 127) Dateien einbinden. Optimalerweise tun Sie dies nach der Zeile 129, damit diese Abschnitte auch unter „Anhang“ gesetzt werden.
+Haben Sie Kapitel, die Sie gerne in den Anhang schieben möchten (Glossare, Transskripte, Versuchsprotokolle und dergleichen), können Sie noch nach dem Kommando `\appendix` (Z. 128) Dateien einbinden. Optimalerweise tun Sie dies nach der Zeile 129, damit diese Abschnitte auch unter „Anhang“ gesetzt werden.
 
-Haben Sie hingegen keine Appendizes, so können Sie die Zeile 129 auch löschen oder durch Voranstellen eines Prozentzeichens auskommentieren.
+Haben Sie hingegen keine Appendizes, so können Sie die Zeile 130 auch löschen oder durch Voranstellen eines Prozentzeichens auskommentieren.
 
-Ebenso können Sie, wenn das von Ihrer\*m Betreuer\*in nicht vorgeschrieben wird, die automatisch erzeugte Selbstständigkeitserklärung (Z. 138) unterbinden, indem Sie die Zeile löschen oder auskommentieren.
+Ebenso können Sie, wenn das von Ihrer\*m Betreuer\*in nicht vorgeschrieben wird, die automatisch erzeugte Selbstständigkeitserklärung (Z. 139) unterbinden, indem Sie die Zeile löschen oder auskommentieren.
 
 ## Gliederung
 
-Es sollte, wie in den Richtlinien zur VWA angegeben, nicht mehr als 3 Gliederungsebenen geben. D.h., dass höchstens das Kommando `\subsection{}` auftreten sollte. Es gilt die Gliederungskette `\chapter` &gt; `\section` &gt; `\subsection`. Die Gliederungszahlen werden dabei automatisch, wo gebraucht, verzweigt und auch automatisch bei jedem neuen Gliederungsabschnitt erhöht.
+Es sollte, wie in den Richtlinien zur ABA angegeben, nicht mehr als 3 Gliederungsebenen geben. D.h., dass höchstens das Kommando `\subsection{}` auftreten sollte. Es gilt die Gliederungskette `\chapter` &gt; `\section` &gt; `\subsection`. Die Gliederungszahlen werden dabei automatisch, wo gebraucht, verzweigt und auch automatisch bei jedem neuen Gliederungsabschnitt erhöht.
 
 ## Zitieren
 
@@ -118,7 +118,7 @@ Zum Setzen von korrekten deutschen Anführungszeichen können Sie eine der folge
     unter "Anführungszeichen"
     ```
 
-Die Funktion der dritten Option wird durch `\MakeOuterQuote{"}` in Zeile 43 der `vwa.tex` bereitgestellt. Löschen Sie diese Zeile oder ändern Sie sie (oder wird sie durch ein Paket, das Sie laden, unwirksam gemacht), werden sämtliche Anführungszeichen in der Arbeit, die durch Gänsefüßchen erzeugt wurden, falsch dargestellt.
+Die Funktion der dritten Option wird durch `\MakeOuterQuote{"}` in Zeile 44 der `vwa.tex` bereitgestellt. Löschen Sie diese Zeile oder ändern Sie sie (oder wird sie durch ein Paket, das Sie laden, unwirksam gemacht), werden sämtliche Anführungszeichen in der Arbeit, die durch Gänsefüßchen erzeugt wurden, falsch dargestellt.
 
 Daher ist eine der ersten beiden Optionen zu empfehlen. Nach ein bisschen Gewöhnung ist sicherlich Option 1 am einfachsten.
 
