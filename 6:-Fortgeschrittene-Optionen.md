@@ -38,6 +38,10 @@ Dieses Einfügen von Optionen ist das, was auf den anderen Seiten dieses Wikis a
 Die meisten Optionen stammen aus dem Paket [KOMA-Script](https://www.ctan.org/pkg/scrbook), die Dokumentenklasse selbst liefert aber noch ein paar eigene Optionen mit. Diese werden nachfolgend besprochen.
 
 ## Optionen der `vwa.cls`
+### `vwastattaba`
+
+Standardmäßig wird seit Version 1.1 der Vorlage die Bezeichnung „abschließende Arbeit“ auf dem Deckblatt und im Text der Selbstständigkeits- sowie der Gendererklärung verwendet. Möchten Sie stattdessen zum alten Verhalten, die Arbeit als „vorwissenschaftliche Arbeit“ zu bezeichnen, zurückkehren, so übergeben Sie der Klasse die Option `vwastattaba`.
+
 ### `umflussabbildungen`
 
 Wird dazu verwendet, dass Sie Abbildungen im Fließtext setzen können. Der Text fließt dann um die Abbildungen herum, wie Sie es aus Textverarbeitungsprogrammen gewohnt sind.
