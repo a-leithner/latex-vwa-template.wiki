@@ -6,7 +6,7 @@ Haben Sie die Dateien heruntergeladen und entpackt bzw. Ihr eigenes Repository a
 
 ## LaTeX startklar machen
 
-Auf jeden Fall werden die folgenden Pakete für das Erstellen einer VWA mit dieser Vorlage benötigt:  
+Auf jeden Fall werden die folgenden Pakete für das Erstellen einer ABA/VWA mit dieser Vorlage benötigt:  
   * `xspace`
   * `inputenc`
   * `fontenc`
@@ -31,8 +31,14 @@ tlmgr install biblatex biber
 
 Diese Vorlage kommt mit einem bestimmten Ordnerlayout daher. Die Hauptdatei, die Sie bearbeiten werden, ist `vwa.tex`. Alle Voreinstellungen und neue Funktionalität ist in der Datei `vwa.cls` enthalten, in der Sie nichts bearbeiten sollten; andernfalls kann meinerseits keine Hilfe geleistet werden, wenn etwas nicht mehr funktioniert.
 
+> [!WARNING]  
+> **Wichtig:** Diese Vorlage wurde erstellt, als „abschließende Arbeiten (ABA)“ noch „vorwissenschaftliche Arbeiten (VWA)“ hießen. Dies ist in den Dateinamen `vwa.cls`, `vwa.tex`, `vwa.bib` widergespiegelt. Diese Dateinamen haben nichts damit zu tun, ob Sie eine VWA oder eine ABA verfassen; die Bezeichnung kann separat eingestellt werden.
+> 
+> Wenn Sie unbedingt möchten, können Sie die Dateien `vwa.tex` und `vwa.bib` in `aba.tex` und `aba.bib` umbenennen (die Datei `vwa.cls` sollte jedoch so benannt bleiben). Dann müssen Sie nur darauf achten, auch den neuen Namen der Bibliographiedatenbank in der `vwa.tex`/`aba.tex` einzutragen, siehe [Grunddaten eingeben][2]!
+
 Es empfiehlt sich, die Kapitel in einzelnen, nummerierten Dateien im Ordner „kapitel“ zu speichern. Weiters ist ein eigener Ordner, bspw. „abbildungen“ für Bilddateien empfehlenswert.
 
 Haben Sie sich eingerichtet, können Sie mit der Einstellung der Grundlagen fortfahren.
 
 [1]: https://github.com/a-leithner/latex-vwa-template
+[2]: https://github.com/a-leithner/latex-vwa-template/wiki/2:-Die-Grunddaten-eingeben#bibliographieresourcen
