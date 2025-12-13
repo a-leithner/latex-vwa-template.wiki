@@ -1,4 +1,4 @@
-Ihre Arbeit hat einige grundlegende Daten, die sich vermutlich im Laufe der Bearbeitung nicht ändern werden. Diese können Sie in der Hauptdatei `vwa.tex` ändern.
+Ihre Arbeit hat einige grundlegende Daten, die sich vermutlich im Laufe der Bearbeitung nicht ändern werden. Diese können Sie in der Hauptdatei `vwa.tex` (oder `aba.tex`, falls Sie die Datei umbenannt haben) ändern.
 
 ## Titel
 
@@ -22,7 +22,7 @@ Die Vorlage sieht vor, dass das Logo Ihrer Schule auf das Deckblatt übernommen 
 
 Weiters ist eine Betreuungsperson zu hinterlegen. In Abstimmung mit dieser können Sie auch eine Bezeichnung für das Deckblatt vergeben. Standardmäßig wird „Betreuer*in: Vorname Nachname“ verwendet; beides lässt sich überschreiben.
 
-Die Datei enthält folgenden Block (Zeilen 67ff.):
+Die Datei enthält folgenden Block (Zeilen 68ff.):
 ```latex
 %  Betreuer*in und Schule:
 %% Das Schullogo ist auf jeden Fall mit Dateiendung (am besten ".png") anzugeben!
@@ -56,7 +56,7 @@ Mittels `\ort` und `\date` legen Sie den Ort Ihrer Schule und das Abgabedatum Ih
 
 ## Zeilenabstand
 
-Formal wird ein eineinhalbzeiliger Zeilenabstand gefordert. Dieser wird mittels `\zeilenabstand{1.5}` in Zeile 85 festgelegt. Sie können natürlich einen anderen Zeilenabstand einstellen, sofern nötig, beachten Sie jedoch dabei, nicht das gewohnte Makro `\linespread` zu verwenden, da die Vorlage Vorkehrungen für den Zeilenabstand in Fußnoten trifft, die über die Verwendung von `\linespread` hinausgehen.
+Formal wird ein eineinhalbzeiliger Zeilenabstand gefordert. Dieser wird mittels `\zeilenabstand{1.5}` in Zeile 86 festgelegt. Sie können natürlich einen anderen Zeilenabstand einstellen, sofern nötig, beachten Sie jedoch dabei, nicht das gewohnte Makro `\linespread` zu verwenden, da die Vorlage Vorkehrungen für den Zeilenabstand in Fußnoten trifft, die über die Verwendung von `\linespread` hinausgehen.
 
 ## Bibliographieresourcen
 
