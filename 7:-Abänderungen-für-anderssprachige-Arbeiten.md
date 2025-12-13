@@ -2,7 +2,7 @@ Die Standardvorlage geht davon aus, dass Sie Ihre Arbeit auf Deutsch abfassen. I
 
 ## Silbentrennung
 
-Da Ihre Arbeit im Blocksatz gesetzt wird, ist Silbentrennung zwingend erforderlich. Dafür ist das Paket [`babel`](https://www.ctan.org/pkg/babel) zuständig, das mit folgendem Kommando (Z. 38) geladen wird:
+Da Ihre Arbeit im Blocksatz gesetzt wird, ist Silbentrennung zwingend erforderlich. Dafür ist das Paket [`babel`](https://www.ctan.org/pkg/babel) zuständig, das mit folgendem Kommando (Z. 39) geladen wird:
 ```latex
 \usepackage[naustrian]{babel}
 ```
@@ -61,7 +61,7 @@ in single `quotes'
 
 ## Deckblatt
 
-Das von dieser Vorlage (mittels `\maketitle`) erzeugte Deckblatt ist stets auf Deutsch abgefasst. Sie müssten, wenn Sie ein eigenes Deckblatt haben wollten, dieses Kommando in der `vwa.tex` entfernen und stattdessen ein eigenes Deckblatt basteln. Beachten Sie, dass Sie dadurch Vorzüge wie die automatisch gesetzte Gendererklärung (auch nur auf Deutsch verfügbar, da nur für Deutsch relevant) verlieren!
+Das von dieser Vorlage (mittels `\maketitle`) erzeugte Deckblatt ist stets auf Deutsch abgefasst. Sie müssten, wenn Sie ein eigenes Deckblatt haben wollten, dieses Kommando in der `vwa.tex` entfernen und stattdessen ein eigenes Deckblatt basteln. Beachten Sie, dass Sie dadurch Vorzüge wie die automatisch gesetzte Gendererklärung (auch nur auf Deutsch verfügbar, da nur für Deutsch relevant) oder die automatisch korrekte Bezeichnung Ihrer Arbeit („vorwissenschaftliche“ oder „abschließende“) verlieren!
 
 Der folgende (unter LPPL-1.3c stehende, da Teil der `vwa.cls`) Code erzeugt in der `vwa.cls` das Deckblatt:
 ```latex
@@ -93,10 +93,11 @@ Auch die Selbstständigkeitserklärung ist nur auf Deutsch verfügbar. Sollten S
 % https://github.com/a-leithner/latex-vwa-template
 \newcommand*{\selbststaendigkeitserklaerung}{
 	\@ensuretownset
+	\@ensuretypelabelset
 	\thispagestyle{empty}
 	\chapter*{Selbstständigkeitserklärung}
-	Ich, \@author, erkläre hiermit, dass ich diese
-	vorwissenschaftliche Arbeit selbstständig und ohne Hilfe Dritter verfasst
+	Ich, \@author, erkläre hiermit, dass ich diese \typelabel
+	Arbeit selbstständig und ohne Hilfe Dritter verfasst
 	habe. Insbesondere versichere ich, dass ich alle wörtlichen und sinngemäßen
 	Übernahmen aus anderen Werken als Zitate kenntlich gemacht und alle
 	verwendeten Quellen angegeben habe.\\[2\baselineskip]\par
@@ -108,6 +109,6 @@ Auch die Selbstständigkeitserklärung ist nur auf Deutsch verfügbar. Sollten S
 	\end{tabular}
 }
 ```
-Beachten Sie, dass `\@ensuretownset` (außerhalb der `vwa.cls` de facto irrelevant) und `\@author` nur innerhalb der `vwa.cls` zur Verfügung stehen!
+Beachten Sie, dass `\@ensuretownset`, `\@ensuretypelabelset` (beide außerhalb der `vwa.cls` de facto irrelevant) und `\@author` nur innerhalb der `vwa.cls` zur Verfügung stehen! (Das Kommando `\typelabel` setzt automatisch die Korrekte Bezeichnung Ihrer Arbeit, also entweder „abschließende“ oder „vorwissenschaftliche“, und steht nur zur Verfügung, wenn zuvor `\@ensuretypelabelset` aufgerufen worden ist; das Kommando `\theort` setzt den Ort Ihrer Schule, wie er für das Deckblatt angegeben wurde und kann nur verwendet werden, wenn `\@ensuretownset` zuvor aufgerufen worden ist.)
 
 Wenn Sie eine eigene Selbstständigkeitserklärung setzen wollen, müssen Sie das Kommando `\selbststaendigkeitserklaerung` aus der `vwa.tex` entweder löschen oder auskommentieren.
