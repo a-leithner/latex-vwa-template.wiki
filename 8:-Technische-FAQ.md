@@ -1,6 +1,6 @@
 Nachstehend finden Sie ein paar Fragen und Antworten, die in der Vergangenheit in Form von [Issues](/a-leithner/latex-vwa-template/issues) aufgetreten sind.
 
-1. **Problem:** *Ich habe meiner Bibliographiedatenbank neue Quellen hinzugefügt und diese in der VWA zitiert. Sie erscheinen aber nicht im PDF, es wird nur die ID der Quelle übernommen.*  
+1. **Problem:** *Ich habe meiner Bibliographiedatenbank neue Quellen hinzugefügt und diese in der Arbeit zitiert. Sie erscheinen aber nicht im PDF, es wird nur die ID der Quelle übernommen.*  
   &nbsp;  
   **Lösung 1:** Nach jedem Hinzufügen von neuen Quellen müssen Sie das PDF erstellen, Biber ausführen und schließlich noch zweimal (!) Ihre Arbeit als PDF erstellen lassen (cf. [die entsprechende Wikiseite](https://github.com/a-leithner/latex-vwa-template/wiki/4:-Das-PDF-erzeugen#das-dokument-zusammenstellen-lassen)).  
   &nbsp;  
@@ -20,4 +20,4 @@ Nachstehend finden Sie ein paar Fragen und Antworten, die in der Vergangenheit i
   &nbsp;  
   **Lösung:** Sie verwenden vermutlich Arch Linux. In diesem Falle ist das Problem mit Biber bekannt, siehe [Issue #402 dort](https://github.com/plk/biber/issues/402). Dort ist ein [Stack Overflow-Beitrag](https://stackoverflow.com/a/72384671/6786876) verlinkt, der rät `libxcrypt-compat` zu installieren. Es hat sich gezeigt, dass das Problem anschließend verschwindet (Stand Jänner 2025).
 
-Ist Ihr Problem oder Ihre Frage hier nicht aufgeführt, zögern Sie bitte nicht, ein [neues Issue zu öffnen](https://github.com/a-leithner/latex-vwa-template/issues/new/choose). Sämtliche Fragen zur VWA-Vorlage oder zum Einstieg in LaTeX (abgesehen vom Umgang mit speziellen Editor-Programmen, weil ich selbst nicht alle Programme auswendig kennen kann) sind gerne gesehen und werden möglichst zeitnah beantwortet.
+Ist Ihr Problem oder Ihre Frage hier nicht aufgeführt, zögern Sie bitte nicht, ein [neues Issue zu öffnen](https://github.com/a-leithner/latex-vwa-template/issues/new/choose). Sämtliche Fragen zur ABA/VWA-Vorlage oder zum Einstieg in LaTeX (abgesehen vom Umgang mit speziellen Editor-Programmen, weil ich selbst nicht alle Programme auswendig kennen kann) sind gerne gesehen und werden möglichst zeitnah beantwortet.
