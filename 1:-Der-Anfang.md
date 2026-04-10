@@ -4,6 +4,10 @@ Sind Sie hier auf GitHub registriert und angemeldet, können Sie alternativ auch
 
 Haben Sie die Dateien heruntergeladen und entpackt bzw. Ihr eigenes Repository auf Ihren Computer geklont, können Sie fortfahren.
 
+## LaTeX-Starthilfe
+
+Haben Sie noch nie mit LaTeX gearbeitet, kann dieses Programm bzw. seine Sprache sehr verwirrend sein. Ich empfehle Ihnen daher, sich zunächst mit ein paar einfachen Beispielen vertraut zu machen; speziell die Tutorials der Firma Overleaf, [hier abzurufen](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes), sind sehr empfehlenswert. Natürlich wird in dieser Vorlage für Ihre ABA einiges anders gemacht als in den Tutorials gezeigt (insbesondere müssen Sie nicht den im Tutorial gezeigten Overleaf-Editor verwenden), doch alle nötigen Unterschiede oder Sonderfunktionen, die Ihnen diese Vorlage bietet, sind in diesem Wiki für Sie erklärt.
+
 ## LaTeX startklar machen
 
 Auf jeden Fall werden die folgenden Pakete für das Erstellen einer ABA/VWA mit dieser Vorlage benötigt:  
