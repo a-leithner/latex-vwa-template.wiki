@@ -158,7 +158,7 @@ erschwert aber die Handhabung, wenn man beide Varianten mischt).
 
 ### Im Text platzieren
 
-Möchten Sie, wie in Word, LibreOffice und Co., Ihre Abbildungen stattdessen lieber von Text umfließen lassen (was sich nur bei besonders kleinen Abbildungen empfiehlt), so können Sie der Dokumentenklasse die Option `umflussabbildungen` übergeben und anschließend vom Text umflossene Abbildungen erzeugen durch
+Möchten Sie, wie in Word, LibreOffice und Co., Ihre Abbildungen stattdessen lieber von Text umfließen lassen (was sich nur bei besonders kleinen Abbildungen empfiehlt), so können Sie der [Dokumentenklasse die Option `umflussabbildungen` übergeben](../6:-Fortgeschrittene-Optionen) und anschließend vom Text umflossene Abbildungen erzeugen durch
 ```latex
 \umflussabbildung{Lineare Funktion ersten Grades (Abb.: Verf.)}{funktion1.png}
 ```
